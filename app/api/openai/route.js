@@ -16,7 +16,7 @@ export async function POST(req) {
         };
 
         const body = JSON.stringify({
-            model: 'gpt-6.1-luna',
+            model: 'gpt-6.1-terra',
             reasoning_effort: 'none',
             messages: [
                 {
